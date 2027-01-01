@@ -64,7 +64,7 @@
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "eslint-plugin-react": "^7.37.4",
     "eslint-plugin-react-hooks": "^5.2.0",
-    "gatsby-plugin-postcss": "^6.14.0",
+    "gatsby-plugin-postcss": "^6.16.1",
     "postcss": "^8.5.3",
     "prettier": "^3.4.2",
     "tailwindcss": "^3.4.17"
